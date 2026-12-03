@@ -1,6 +1,6 @@
 """Render WakaTime's "Activity last year" calendar as an SVG heatmap.
 
-Usage:  WAKATIME_API_KEY=... python waka_heatmap.py OUTPUT.svg
+Usage:  WAKATIME_TOKEN=waka_tok_... python waka_heatmap.py OUTPUT.svg
         python waka_heatmap.py OUTPUT.svg --demo   (random data, no API call)
 """
 
@@ -41,7 +41,7 @@ def fail(msg: str) -> None:
 
 def get_json(url: str, token: str):
     """Return (status, json). WakaTime answers 202 while it is still computing stats."""
-    req = urllib.request.Request(url, headers={"Authorization": f"Basic {token}"})
+    req = urllib.request.Request(url, headers={"Authorization": token})
     try:
         with urllib.request.urlopen(req, timeout=60) as resp:
             return resp.status, json.load(resp)
@@ -54,9 +54,10 @@ def get_json(url: str, token: str):
 def from_insights(token: str) -> dict:
     for attempt in range(6):
         status, payload = get_json(API, token)
-        if status == 401:
-            fail("WakaTime says the API key is invalid (401). Re-copy it from "
-                     "https://wakatime.com/settings/api-key into the WAKATIME_API_KEY secret.")
+        if status in (401, 403):
+            fail(f"WakaTime rejected the token ({status}). Copy your personal OAuth token "
+                 "(starts with waka_tok_) from https://wakatime.com/oauth into the "
+                 "WAKATIME_TOKEN repo secret.")
         days = (payload or {}).get("data", {}).get("days") or []
         if status == 200 and days:
             out = {}
@@ -85,8 +86,12 @@ def from_summaries(token: str, today: dt.date) -> dict:
     return out
 
 
-def fetch_days(api_key: str, today: dt.date) -> dict:
-    token = base64.b64encode(api_key.strip().encode()).decode()
+def fetch_days(secret: str, today: dt.date) -> dict:
+    secret = secret.strip()
+    if secret.startswith("waka_tok_"):
+        token = f"Bearer {secret}"  # OAuth access token
+    else:
+        token = "Basic " + base64.b64encode(secret.encode()).decode()
     days = from_insights(token)
     if not days:
         print("Insights unavailable, falling back to daily summaries")
@@ -195,10 +200,11 @@ def main() -> None:
     if "--demo" in sys.argv:
         days = demo_days(today)
     else:
-        key = os.environ.get("WAKATIME_API_KEY", "")
+        key = os.environ.get("WAKATIME_TOKEN", "")
         if not key.strip():
-            fail("WAKATIME_API_KEY secret is missing. Add it under repo Settings -> "
-                     "Secrets and variables -> Actions.")
+            fail("WAKATIME_TOKEN secret is missing. Copy your personal OAuth token from "
+                 "https://wakatime.com/oauth and add it under repo Settings -> "
+                 "Secrets and variables -> Actions.")
         days = fetch_days(key, today)
         if not days:
             fail("WakaTime returned no days; not overwriting the existing heatmap")

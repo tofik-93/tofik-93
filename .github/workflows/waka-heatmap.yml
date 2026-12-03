@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
       - name: Render heatmap
         env:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_TOKEN: ${{ secrets.WAKATIME_TOKEN }}
         run: python .github/scripts/waka_heatmap.py wakatime/waka-heatmap.svg
       - name: Commit & Push
         run: |
