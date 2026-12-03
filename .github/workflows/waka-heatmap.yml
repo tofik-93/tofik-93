@@ -1,0 +1,31 @@
+name: WakaTime Heatmap
+
+on:
+  schedule:
+    - cron: "0 19 * * *" # daily, after the WakaTime Stats run
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  heatmap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Render heatmap
+        env:
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+        run: python .github/scripts/waka_heatmap.py wakatime/waka-heatmap.svg
+      - name: Commit & Push
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add wakatime/waka-heatmap.svg
+          if git commit -m "chore: update WakaTime heatmap"; then
+            git pull --rebase
+            git push
+          fi

@@ -179,6 +179,12 @@ tofik@smart-tech:~$ cat profile.json
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.editors%5B0%5D.name&label=EDITOR&style=for-the-badge&color=D97757&labelColor=0f0c29&logo=anthropic&logoColor=D97757" alt="Top editor"/>
 </a>
 
+<br/><br/>
+
+<a href="https://wakatime.com/@tofa93">
+<img src="./wakatime/waka-heatmap.svg" width="100%" alt="WakaTime activity last year"/>
+</a>
+
 </div>
 
 <!--START_SECTION:waka-->
