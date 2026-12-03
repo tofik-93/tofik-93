@@ -1,252 +1,256 @@
+<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00a86b,50:018a5a,100:013220&height=220&section=header&text=Tofik%20Mifta&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Software%20Engineer%20%E2%80%A2%20Founder&descAlignY=58&descSize=18" width="100%" alt="Tofik Mifta"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=300&section=header&text=TOFIK%20MIFTA&fontSize=80&fontColor=00F7FF&stroke=FF00E5&strokeWidth=2&animation=twinkling&desc=Full-Stack%20Developer%20%E2%9C%A6%20Software%20Engineer%20%E2%9C%A6%20Founder&descSize=20&descAlignY=72" width="100%" alt="Tofik Mifta"/>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00A86B&center=true&vCenter=true&width=650&lines=Hi+there%2C+I'm+Tofik+%F0%9F%91%8B;Full-Stack+Developer+%7C+Next.js+%2B+NestJS;Building+ERP+%26+AI-powered+systems;Founder+of+Smart+Tech+Solution+%F0%9F%9A%80;Code.+Build.+Innovate.+Repeat." alt="Typing SVG"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=2800&pause=700&color=FF00E5&center=true&vCenter=true&multiline=false&width=760&height=50&lines=%3E+Initializing+Tofik.exe+...;%3E+Full-Stack+Engineer+%E2%9A%A1+Next.js+%C2%B7+NestJS;%3E+Architecting+Microservices+%26+ERP+Systems;%3E+Shipping+AI-Powered+Products+%F0%9F%A4%96;%3E+Founder+%40+Smart+Tech+Solution+%F0%9F%9A%80" alt="Typing intro"/>
 
 <p>
-  <a href="https://www.linkedin.com/in/tofik-mifta-8856452b1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:tofikmifta97@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://x.com/tofik_mifta"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-  <a href="https://github.com/tofik-93"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/tofik-mifta-8856452b1/"><img src="https://img.shields.io/badge/LinkedIn-0f0c29?style=for-the-badge&logo=linkedin&logoColor=00F7FF" alt="LinkedIn"/></a>
+  <a href="mailto:tofikmifta97@gmail.com"><img src="https://img.shields.io/badge/Email-0f0c29?style=for-the-badge&logo=gmail&logoColor=FF00E5" alt="Email"/></a>
+  <a href="https://x.com/tofik_mifta"><img src="https://img.shields.io/badge/X-0f0c29?style=for-the-badge&logo=x&logoColor=00F7FF" alt="X"/></a>
+  <a href="https://github.com/tofik-93"><img src="https://img.shields.io/badge/GitHub-0f0c29?style=for-the-badge&logo=github&logoColor=FF00E5" alt="GitHub"/></a>
+  <a href="https://wakatime.com/@tofa93"><img src="https://img.shields.io/badge/WakaTime-0f0c29?style=for-the-badge&logo=wakatime&logoColor=00F7FF" alt="WakaTime"/></a>
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=tofik-93&label=Profile%20Views&color=00a86b&style=for-the-badge" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/tofik-93?label=Followers&style=for-the-badge&color=013220&logo=github" alt="Followers"/>
-<img src="https://img.shields.io/badge/Open%20to-Collaborate-00a86b?style=for-the-badge" alt="Open to collaborate"/>
+<img src="https://komarev.com/ghpvc/?username=tofik-93&label=PROFILE%20VIEWS&color=7B2FF7&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/tofik-93?label=FOLLOWERS&style=for-the-badge&color=FF00E5&labelColor=0f0c29&logo=github" alt="Followers"/>
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-00F7FF?style=for-the-badge&labelColor=0f0c29" alt="Open to work"/>
 
 </div>
 
----
+<!-- ═══════════════════════  3D CONTRIBUTION CITY  ═══════════════════════ -->
+<div align="center">
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+<picture>
+  <source media="(prefers-color-scheme: dark)"  srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-season-animate.svg" />
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2FF7,50:FF00E5,100:00F7FF&height=3" width="100%"/>
+
+## ⚡ `whoami`
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="58%" valign="top">
 
-I'm a **Full-Stack Developer & Software Engineer** from 🇪🇹 **Ethiopia**, passionate about building reliable, scalable, user-focused software — from pixel-perfect frontends to robust microservice backends.
-
-```ts
-const tofik = {
-  location:   "Ethiopia 🇪🇹",
-  education:  "Adama Science & Technology University (ASTU)",
-  role:       "Full-Stack Developer",
-  founder:    "Smart Tech Solution",
-  focus:      ["Web", "Mobile", "Microservices", "ERP"],
-  interests:  ["Software Architecture", "AI", "Cloud"],
-  mission:    "Build technology that solves real-world problems",
-};
+```bash
+tofik@smart-tech:~$ cat profile.json
+```
+```json
+{
+  "name":       "Tofik Mifta",
+  "location":   "Ethiopia 🇪🇹",
+  "education":  "Adama Science & Technology University",
+  "role":       "Full-Stack Developer · Software Engineer",
+  "company":    "Founder @ Smart Tech Solution",
+  "stack":      ["TypeScript", "Next.js", "NestJS", "Flutter"],
+  "loves":      ["Software Architecture", "AI", "ERP", "Cloud"],
+  "mission":    "Build technology that solves real-world problems"
+}
 ```
 
 </td>
-<td width="40%" align="center" valign="middle">
+<td width="42%" valign="top">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding"/>
+```diff
++ 🧩 Designing microservice backends
++ 🖥️ Crafting fast, modern frontends
++ 📱 Building cross-platform mobile apps
++ 🤖 Integrating AI into real products
++ 🏢 Delivering ERP & business systems
++ ☁️ Shipping with Docker & the cloud
+```
 
 </td>
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,50:FF00E5,100:7B2FF7&height=3" width="100%"/>
 
-## 🛠️ Tech Stack
+## 🧬 Tech Arsenal
 
 <div align="center">
 
-| Area | Technologies |
-| :--: | :-- |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap&perline=9" /> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,java,spring,graphql&perline=8" /> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&perline=4" /> |
-| **Mobile** | <img src="https://skillicons.dev/icons?i=flutter,dart&perline=2" /> |
-| **DevOps & Tools** | <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,kubernetes,aws,nginx,linux,vscode&perline=9" /> |
+**FRONTEND**<br/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap&theme=dark" />
+
+**BACKEND**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,java,spring,graphql&theme=dark" />
+
+**DATA**<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis&theme=dark" />
+
+**MOBILE**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**DEVOPS & TOOLS**<br/>
+<img src="https://skillicons.dev/icons?i=flutter,dart&theme=dark" />
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,kubernetes,aws,nginx,linux,vscode&theme=dark" />
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2FF7,50:FF00E5,100:00F7FF&height=3" width="100%"/>
 
-## 🚀 Featured Projects
+## 🛸 Featured Builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 📈 Sales Predictor
-AI-powered sales forecasting and market basket analysis platform.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2FF7,100:00F7FF&height=70&text=Sales%20Predictor&fontSize=28&fontColor=ffffff" width="100%"/>
 
-- 📊 Sales forecasting & prediction
-- 🛒 Market basket analysis
-- 🤖 Machine-learning integration
-- 🏗️ Full-stack architecture
+**AI-powered sales forecasting & market basket analysis.**
 
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/ML-FF6F00?style=flat-square&logo=scikitlearn&logoColor=white"/>
+`📊 Forecasting` `🛒 Basket Analysis` `🤖 ML` `🏗️ Full-Stack`
+
+<img src="https://img.shields.io/badge/React-0f0c29?style=flat-square&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-0f0c29?style=flat-square&logo=nodedotjs&logoColor=339933"/>
+<img src="https://img.shields.io/badge/PostgreSQL-0f0c29?style=flat-square&logo=postgresql&logoColor=4169E1"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-0f0c29?style=flat-square&logo=scikitlearn&logoColor=F7931E"/>
 
 </td>
 <td width="50%" valign="top">
 
-### 🏢 BKG HRMS
-Enterprise HR Management System built on microservices.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF00E5,100:7B2FF7&height=70&text=BKG%20HRMS&fontSize=28&fontColor=ffffff" width="100%"/>
 
-- 👥 Employee & organization management
-- 🔐 Authentication & authorization
-- 🔄 Workflow & approval engine
-- 📊 Enterprise reporting
+**Enterprise HR management on a microservices architecture.**
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black"/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+`👥 Employees` `🔐 Auth & RBAC` `🔄 Workflows` `📊 Reporting`
+
+<img src="https://img.shields.io/badge/Next.js-0f0c29?style=flat-square&logo=nextdotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS-0f0c29?style=flat-square&logo=nestjs&logoColor=E0234E"/>
+<img src="https://img.shields.io/badge/MongoDB-0f0c29?style=flat-square&logo=mongodb&logoColor=47A248"/>
+<img src="https://img.shields.io/badge/Drizzle-0f0c29?style=flat-square&logo=drizzle&logoColor=C5F74F"/>
+<img src="https://img.shields.io/badge/Docker-0f0c29?style=flat-square&logo=docker&logoColor=2496ED"/>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🏋️ Gym Management System
-A digital platform for running gym operations end to end.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,100:7B2FF7&height=70&text=Gym%20Management&fontSize=28&fontColor=ffffff" width="100%"/>
 
-- 👤 Member management
-- 💳 Membership plans & billing
-- 📈 Business reporting
-- 🏋️ Daily operations
+**End-to-end platform for running a modern gym.**
+
+`👤 Members` `💳 Memberships` `📈 Reports` `🏋️ Operations`
 
 </td>
 <td width="50%" valign="top">
 
-### 🏨 Hotel Management System
-Manage hotel operations and guest services in one place.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2FF7,100:FF00E5&height=70&text=Hotel%20Management&fontSize=28&fontColor=ffffff" width="100%"/>
 
-- 🛏️ Reservation management
-- 👥 Customer management
-- 📊 Operational reporting
+**Reservations, guests and operations in one place.**
+
+`🛏️ Reservations` `👥 Customers` `📊 Reports`
 
 </td>
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,50:FF00E5,100:7B2FF7&height=3" width="100%"/>
 
-## 📊 GitHub Analytics
+## 📡 Telemetry
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tofik-93&theme=github_dark" alt="Profile Details"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tofik-93&theme=radical" alt="Profile details"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tofik-93&theme=github_dark" alt="GitHub Stats"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tofik-93&theme=github_dark&utcOffset=3" alt="Productive Time"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tofik-93&theme=radical" alt="Stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tofik-93&theme=radical&utcOffset=3" alt="Productive time"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tofik-93&theme=github_dark" alt="Repos per Language"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tofik-93&theme=github_dark" alt="Most Commit Language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tofik-93&theme=radical" alt="Repos per language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tofik-93&theme=radical" alt="Most commit language"/>
 
-<img width="80%" src="https://streak-stats.demolab.com/?user=tofik-93&theme=tokyonight&hide_border=true&ring=00A86B&fire=00A86B&currStreakLabel=00A86B&background=0d1117" alt="GitHub Streak"/>
-
-<img width="100%" src="https://ghchart.rshah.org/00a86b/tofik-93" alt="Contribution Chart"/>
+<img width="85%" src="https://streak-stats.demolab.com/?user=tofik-93&theme=radical&hide_border=true&background=0f0c29&ring=FF00E5&fire=00F7FF&currStreakLabel=00F7FF&sideLabels=FF00E5&dates=8B949E" alt="Streak"/>
 
 </div>
 
----
-
-## ⏱️ WakaTime Coding Activity
+### ⏱️ WakaTime
 
 <div align="center">
 
 <a href="https://wakatime.com/@tofa93">
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.human_readable_total&label=Last%207%20days&style=for-the-badge&color=00a86b&logo=wakatime&logoColor=white" alt="Last 7 days"/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.human_readable_daily_average&label=Daily%20average&style=for-the-badge&color=013220&logo=wakatime&logoColor=white" alt="Daily average"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.human_readable_total&label=LAST%207%20DAYS&style=for-the-badge&color=7B2FF7&labelColor=0f0c29&logo=wakatime&logoColor=00F7FF" alt="Last 7 days"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.human_readable_daily_average&label=DAILY%20AVG&style=for-the-badge&color=FF00E5&labelColor=0f0c29&logo=wakatime&logoColor=00F7FF" alt="Daily average"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.languages%5B0%5D.name&label=TOP%20LANG&style=for-the-badge&color=3178C6&labelColor=0f0c29&logo=typescript&logoColor=3178C6" alt="Top language"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.editors%5B0%5D.name&label=EDITOR&style=for-the-badge&color=D97757&labelColor=0f0c29&logo=anthropic&logoColor=D97757" alt="Top editor"/>
 </a>
-<br/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.languages%5B0%5D.name&label=Top%20language&style=for-the-badge&color=3178C6&logo=typescript&logoColor=white" alt="Top language"/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.editors%5B0%5D.name&label=Top%20editor&style=for-the-badge&color=D97757&logo=anthropic&logoColor=white" alt="Top editor"/>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.operating_systems%5B0%5D.name&label=OS&style=for-the-badge&color=0078D6&logo=windows&logoColor=white" alt="OS"/>
 
 </div>
-
-### 📅 This Week I Spent My Time On
 
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7B2FF7,50:FF00E5,100:00F7FF&height=3" width="100%"/>
 
 ## 🏢 Smart Tech Solution
 
 <div align="center">
 
-> ***Building innovative digital solutions for businesses.***
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=18&duration=3000&pause=600&color=00F7FF&center=true&vCenter=true&width=600&lines=Web+%26+Mobile+Applications;ERP+%26+Business+Management+Systems;AI-Powered+Software+Solutions;IoT+%26+Smart+Systems;Custom+Software+Development" alt="Smart Tech services"/>
 
-| 🌐 Web & Mobile Apps | 🧾 ERP & Business Systems | 🤖 AI-Powered Software | 📡 IoT & Smart Systems | 🛠️ Custom Software |
-| :--: | :--: | :--: | :--: | :--: |
+*Building innovative digital solutions for businesses.*
 
 </div>
-
----
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-## 🌱 Currently Exploring
+### 🔭 Currently Exploring
 
-- 🧩 Microservices architecture
-- 🟦 Advanced TypeScript & NestJS
-- 🤖 AI & Machine Learning
-- ☁️ Cloud-native applications
-- 🐳 Docker & Kubernetes
-- 🏗️ System design & distributed systems
+```yaml
+- Microservices Architecture
+- Advanced TypeScript & NestJS
+- AI & Machine Learning
+- Cloud-Native Applications
+- Docker & Kubernetes
+- System Design & Distributed Systems
+```
 
 </td>
 <td width="50%" valign="top">
 
-## 🎯 Goals
+### 🎯 Mission Log
 
-- 🚀 Ship scalable, impactful products
-- 🌍 Contribute to open source
-- 🧠 Level up in system design
-- 🤝 Collaborate with great developers
-- 💡 Solve real-world problems with tech
+```yaml
+- Ship scalable, impactful products
+- Contribute to open source
+- Master system design & architecture
+- Collaborate with world-class devs
+- Solve real-world problems with tech
+```
 
 </td>
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00F7FF,50:FF00E5,100:7B2FF7&height=3" width="100%"/>
 
-## 🐍 Contribution Snake
+## 🐍 Snake Mode
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tofik-93/tofik-93/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/tofik-93/tofik-93/output/github-contribution-grid-snake-neon.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tofik-93/tofik-93/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/tofik-93/tofik-93/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <img src="https://raw.githubusercontent.com/tofik-93/tofik-93/output/github-contribution-grid-snake-neon.svg" width="100%" alt="Snake eating contributions"/>
 </picture>
 
 </div>
 
----
-
-## 📫 Let's Connect
-
+<!-- ═══════════════════════════  FOOTER  ═══════════════════════════ -->
 <div align="center">
 
-**I'm always open to collaborations, freelance projects, and interesting conversations.**
+### 📬 Let's build something legendary
 
-<a href="https://www.linkedin.com/in/tofik-mifta-8856452b1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:tofikmifta97@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://x.com/tofik_mifta"><img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
-<a href="https://github.com/tofik-93"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/tofik-mifta-8856452b1/"><img src="https://img.shields.io/badge/CONNECT-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&labelColor=0f0c29"/></a>
+<a href="mailto:tofikmifta97@gmail.com"><img src="https://img.shields.io/badge/HIRE-Email-FF00E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f0c29"/></a>
+<a href="https://x.com/tofik_mifta"><img src="https://img.shields.io/badge/FOLLOW-X-00F7FF?style=for-the-badge&logo=x&logoColor=white&labelColor=0f0c29"/></a>
 
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1000&color=00A86B&center=true&vCenter=true&width=500&lines=Code.+Build.+Innovate.+Repeat.+%F0%9F%92%BB;Thanks+for+visiting!+%E2%AD%90" alt="Footer typing"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:013220,50:018a5a,100:00a86b&height=120&section=footer" width="100%" alt="Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:24243e,50:302b63,100:0f0c29&height=160&section=footer&text=Code.%20Build.%20Innovate.%20Repeat.&fontSize=26&fontColor=FF00E5&fontAlignY=70&animation=twinkling" width="100%" alt="Footer"/>
 
 </div>
