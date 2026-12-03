@@ -10,6 +10,8 @@ import json
 import os
 import random
 import sys
+import time
+import urllib.error
 import urllib.request
 from html import escape
 
@@ -28,19 +30,62 @@ LEFT, TOP = 44, 62  # space for weekday labels and title + month labels
 PAD = 16
 
 
-def fetch_days(api_key: str) -> dict:
-    token = base64.b64encode(api_key.encode()).decode()
-    req = urllib.request.Request(API, headers={"Authorization": f"Basic {token}"})
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        payload = json.load(resp)
-    days = payload.get("data", {}).get("days", [])
+SUMMARIES = "https://wakatime.com/api/v1/users/current/summaries?start={start}&end={end}"
+
+
+def get_json(url: str, token: str):
+    """Return (status, json). WakaTime answers 202 while it is still computing stats."""
+    req = urllib.request.Request(url, headers={"Authorization": f"Basic {token}"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            return resp.status, json.load(resp)
+    except urllib.error.HTTPError as err:
+        body = err.read().decode(errors="replace")[:300]
+        print(f"WakaTime {err.code} for {url.split('?')[0]}: {body}")
+        return err.code, None
+
+
+def from_insights(token: str) -> dict:
+    for attempt in range(6):
+        status, payload = get_json(API, token)
+        if status == 401:
+            sys.exit("WakaTime says the API key is invalid (401). Re-copy it from "
+                     "https://wakatime.com/settings/api-key into the WAKATIME_API_KEY secret.")
+        days = (payload or {}).get("data", {}).get("days") or []
+        if status == 200 and days:
+            out = {}
+            for d in days:
+                secs = d.get("total")
+                if secs is None:
+                    secs = d.get("total_seconds", 0)
+                out[dt.date.fromisoformat(d["date"])] = float(secs or 0)
+            return out
+        still_computing = status == 202 or (payload or {}).get("data", {}).get("is_up_to_date") is False
+        if not still_computing:
+            break
+        print(f"WakaTime is still computing last year's stats, retrying ({attempt + 1}/6)...")
+        time.sleep(20)
+    return {}
+
+
+def from_summaries(token: str, today: dt.date) -> dict:
+    status, payload = get_json(
+        SUMMARIES.format(start=today - dt.timedelta(days=364), end=today), token)
     out = {}
-    for d in days:
-        seconds = d.get("total")
-        if seconds is None:
-            seconds = d.get("total_seconds", 0)
-        out[dt.date.fromisoformat(d["date"])] = float(seconds or 0)
+    for s in (payload or {}).get("data", []):
+        date = s.get("range", {}).get("date")
+        if date:
+            out[dt.date.fromisoformat(date)] = float(s.get("grand_total", {}).get("total_seconds", 0))
     return out
+
+
+def fetch_days(api_key: str, today: dt.date) -> dict:
+    token = base64.b64encode(api_key.strip().encode()).decode()
+    days = from_insights(token)
+    if not days:
+        print("Insights unavailable, falling back to daily summaries")
+        days = from_summaries(token, today)
+    return days
 
 
 def demo_days(end: dt.date) -> dict:
@@ -144,10 +189,11 @@ def main() -> None:
     if "--demo" in sys.argv:
         days = demo_days(today)
     else:
-        key = os.environ.get("WAKATIME_API_KEY")
-        if not key:
-            sys.exit("WAKATIME_API_KEY is not set")
-        days = fetch_days(key)
+        key = os.environ.get("WAKATIME_API_KEY", "")
+        if not key.strip():
+            sys.exit("WAKATIME_API_KEY secret is missing. Add it under repo Settings -> "
+                     "Secrets and variables -> Actions.")
+        days = fetch_days(key, today)
         if not days:
             sys.exit("WakaTime returned no days; not overwriting the existing heatmap")
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
