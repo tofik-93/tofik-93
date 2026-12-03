@@ -137,12 +137,17 @@ Manage hotel operations and guest services in one place.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=tofik-93&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=00a86b&icon_color=00a86b&bg_color=0d1117" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tofik-93&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=00a86b&bg_color=0d1117" alt="Top Languages"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tofik-93&theme=github_dark" alt="Profile Details"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tofik-93&theme=github_dark" alt="GitHub Stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=tofik-93&theme=github_dark&utcOffset=3" alt="Productive Time"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tofik-93&theme=github_dark" alt="Repos per Language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tofik-93&theme=github_dark" alt="Most Commit Language"/>
 
 <img width="80%" src="https://streak-stats.demolab.com/?user=tofik-93&theme=tokyonight&hide_border=true&ring=00A86B&fire=00A86B&currStreakLabel=00A86B&background=0d1117" alt="GitHub Streak"/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tofik-93&bg_color=0d1117&color=00a86b&line=00a86b&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
+<img width="100%" src="https://ghchart.rshah.org/00a86b/tofik-93" alt="Contribution Chart"/>
 
 </div>
 
@@ -152,8 +157,14 @@ Manage hotel operations and guest services in one place.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/wakatime?username=tofa93&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&title_color=00a86b&bg_color=0d1117" alt="WakaTime Languages"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/wakatime?username=tofa93&theme=tokyonight&hide_border=true&title_color=00a86b&icon_color=00a86b&bg_color=0d1117" alt="WakaTime Stats"/>
+<a href="https://wakatime.com/@tofa93">
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.human_readable_total&label=Last%207%20days&style=for-the-badge&color=00a86b&logo=wakatime&logoColor=white" alt="Last 7 days"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.human_readable_daily_average&label=Daily%20average&style=for-the-badge&color=013220&logo=wakatime&logoColor=white" alt="Daily average"/>
+</a>
+<br/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.languages%5B0%5D.name&label=Top%20language&style=for-the-badge&color=3178C6&logo=typescript&logoColor=white" alt="Top language"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.editors%5B0%5D.name&label=Top%20editor&style=for-the-badge&color=D97757&logo=anthropic&logoColor=white" alt="Top editor"/>
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwakatime.com%2Fapi%2Fv1%2Fusers%2Ftofa93%2Fstats&query=%24.data.operating_systems%5B0%5D.name&label=OS&style=for-the-badge&color=0078D6&logo=windows&logoColor=white" alt="OS"/>
 
 </div>
 
