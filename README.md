@@ -1,66 +1,64 @@
+
 <div align="center">
-  
-<!-- Animated Header with your name -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00a86b,100:013220&height=180&section=header&text=Tofik%20Mifta&fontSize=60&animation=fadeIn&fontColor=ffffff&desc=Fullstack%20Developer&descAlignY=75&descSize=20" alt="Header" />
 
-<!-- Professional tagline -->
-<h3>👨‍💻 Fullstack Developer | ASTU Graduate | Problem Solver</h3>
-<p>Building efficient solutions with modern web & mobile technologies</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00a86b,100:013220&height=180&section=header&text=Tofik%20Mifta&fontSize=60&animation=fadeIn&fontColor=ffffff&desc=Full-Stack%20Developer&descAlignY=75&descSize=20" width="100%" alt="Tofik Mifta Header"/>
 
-<!-- Contact badges -->
+### 👨‍💻 Full-Stack Developer | Software Engineer | Tech Entrepreneur
+
+Building scalable web applications, mobile solutions, and intelligent software systems.
+
 <p>
-  <a href="https://www.linkedin.com/in/tofik-mifta-8856452b1/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:tofikmifta97@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://x.com/tofik_mifta" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-  </a>
-  <a href="https://github.com/tofik-93" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
+<a href="https://www.linkedin.com/in/tofik-mifta-8856452b1/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:tofikmifta97@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://x.com/tofik_mifta"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white"/></a>
+<a href="https://github.com/tofik-93"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=tofik-93&label=Profile%20Views&color=00a86b&style=flat" alt="Profile Views"/>
 
 </div>
 
 ---
 
-## 🎓 Education
-**Adama Science and Technology University (ASTU)** - Graduate  
-*Bachelor's Degree in Software Engineering/Computer Science*
+## 👨‍💻 About Me
 
-## 🚀 About Me
-I'm a passionate Fullstack Developer from Ethiopia with a solid foundation from ASTU. I specialize in creating web and mobile applications that solve real-world problems. My approach combines clean code principles with cutting-edge technologies to deliver scalable and maintainable solutions.
+I'm a Full-Stack Developer and Software Engineer based in Ethiopia, passionate about building reliable, scalable, and user-focused software solutions.
 
-- 🌍 **Based in**: Ethiopia
-- 🎓 **Education**: Graduate of Adama Science and Technology University
-- 💡 **Focus**: Fullstack web & mobile development, scalable architecture
-- 🌱 **Mindset**: Continuous learner, always exploring new technologies
+I specialize in modern web development, backend architecture, microservices, and mobile application development.
+
+- 🌍 Location: Ethiopia
+- 🎓 Education: Adama Science and Technology University (ASTU)
+- 💼 Role: Full-Stack Developer
+- 🚀 Founder: Smart Tech Solution
+- 💡 Interests: Software Architecture, AI, ERP Systems, and Cloud Technologies
+- 🎯 Goal: Building technology that solves real-world problems
 
 ---
 
 ## 🛠️ Tech Stack
 
-### **Frontend Development**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap,mui" alt="Frontend Technologies" />
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,bootstrap"/>
 </p>
 
-### **Backend Development**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,java,spring,mongodb,postgresql,mysql,graphql" alt="Backend Technologies" />
+### Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,python,django,java,spring,mongodb,postgres,mysql,graphql"/>
 </p>
 
-### **Mobile Development**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react" alt="Mobile Technologies" />
+### Mobile Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=flutter,dart"/>
 </p>
 
-### **Tools & Others**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,aws,nginx,linux,vscode" alt="Tools" />
+### DevOps & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,aws,nginx,linux,vscode"/>
 </p>
 
 ---
@@ -68,92 +66,152 @@ I'm a passionate Fullstack Developer from Ethiopia with a solid foundation from 
 ## 📊 GitHub Analytics
 
 <div align="center">
-  
-<!-- GitHub Stats -->
-<img src="https://github-readme-stats.vercel.app/api?username=tofik-93&show_icons=true&theme=radical&hide_border=true&count_private=true&hide=prs" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tofik-93&layout=compact&theme=radical&hide_border=true" width="41.2%" />
 
-<!-- GitHub Streak -->
-<img src="https://streak-stats.demolab.com/?user=tofik-93&theme=radical&hide_border=true" width="48%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=tofik-93&show_icons=true&theme=radical&hide_border=true&count_private=true&hide=prs" alt="GitHub Stats"/>
 
-<!-- Snake Animation (Binary Rain Effect) -->
-<img src="https://github.com/tofik-93/tofik-93/blob/output/github-contribution-grid-snake.svg" alt="Snake animation" width="90%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tofik-93&layout=compact&theme=radical&hide_border=true" alt="Top Languages"/>
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=tofik-93&theme=radical&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 🏆 Featured Projects
+## ⏱️ WakaTime Coding Activity
 
-### **Fullstack E-commerce Platform**
-**Tech**: Next.js · Node.js · MongoDB · Tailwind CSS  
-**Description**: Complete e-commerce solution with user authentication, product management, and payment integration.
+<div align="center">
 
-### **Mobile Task Management App**
-**Tech**: Flutter · Firebase · BLoC Pattern  
-**Description**: Cross-platform task manager with real-time sync and offline support.
+<img src="https://github-readme-stats.vercel.app/api/wakatime?username=waka_54cdbdab-6ca0-411f-b46d-e3a1ee91c000&theme=radical&hide_border=true&layout=compact" width="70%" alt="WakaTime Coding Statistics"/>
 
-### **Blockchain Voting System**
-**Tech**: Solidity · React · Web3.js  
-**Description**: Secure, transparent voting system built on blockchain technology.
+</div>
 
----
+### Weekly Coding Activity
 
-## 🌱 Currently Learning & Exploring
-- **Blockchain Development** with **Solidity** and smart contracts
-- **Microservices Architecture** using Docker and Kubernetes
-- **Cloud Native Applications** on AWS and Azure
-- **Advanced TypeScript Patterns** for scalable applications
-- **System Design** principles for high-performance applications
+<!--START_SECTION:waka-->
+<!--END_SECTION:waka-->
 
 ---
 
-## 📈 GitHub Activity
-<!-- Activity Graph -->
-![Tofik's Activity Graph](https://activity-graph.herokuapp.com/graph?username=tofik-93&theme=github&hide_border=true&area=true)
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/tofik-93/tofik-93/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Sales Predictor
+
+AI-powered sales forecasting and market basket analysis platform.
+
+- 📊 Sales forecasting and prediction
+- 🛒 Market basket analysis
+- 🤖 Machine learning integration
+- 🏗️ Full-stack architecture
+
+**Technologies:** React, Node.js, PostgreSQL, Machine Learning
+
+### 2. BKG HRMS
+
+Enterprise Human Resource Management System with a microservices architecture.
+
+- 👥 Employee and organizational management
+- 🔐 Authentication and authorization
+- 🔄 Workflow and approval management
+- 📊 Enterprise reporting
+
+**Technologies:** Next.js, NestJS, MongoDB, Drizzle ORM, Docker
+
+### 3. Gym Management System
+
+A digital platform for managing gym operations.
+
+- 👤 Member management
+- 💳 Membership management
+- 📈 Business reporting
+- 🏋️ Gym operations
+
+### 4. Hotel Management System
+
+A solution for managing hotel operations and services.
+
+- 🏨 Reservation management
+- 👥 Customer management
+- 📊 Operational reporting
+
+---
+
+## 🏢 Entrepreneurship
+
+<div align="center">
+
+### Smart Tech Solution
+
+*Building innovative digital solutions for businesses.*
+
+</div>
+
+Smart Tech Solution focuses on delivering technology-driven solutions:
+
+- Web and mobile application development
+- ERP and business management systems
+- AI-powered software solutions
+- IoT and smart systems
+- Custom software development
+
+---
+
+## 🌱 Currently Exploring
+
+- Microservices Architecture
+- Advanced TypeScript and NestJS
+- AI and Machine Learning
+- Cloud-Native Applications
+- Docker and Kubernetes
+- System Design and Distributed Systems
 
 ---
 
 ## 🎯 Professional Goals
-1. **Contribute to Open Source** - Actively participate in meaningful projects
-2. **Master Fullstack Architecture** - Deep dive into scalable system design
-3. **Mentor Others** - Share knowledge with aspiring developers
-4. **Build Impactful Products** - Create solutions that make a difference
 
----
-
-## 📝 Latest Blog Posts
-*Coming soon - I'm currently working on:*
-- "Building Scalable Backends with NestJS Microservices"
-- "Flutter vs React Native: A Practical Comparison"
-- "Implementing CI/CD for Modern Web Applications"
+- 🚀 Build scalable and impactful software products
+- 🌍 Contribute to open-source communities
+- 🧠 Improve system design and architecture skills
+- 🤝 Collaborate with talented developers
+- 💡 Use technology to solve real-world challenges
 
 ---
 
 ## 📫 Let's Connect
-<p align="center">
-  <a href="https://www.linkedin.com/in/tofik-mifta-8856452b1/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:tofikmifta97@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://x.com/tofik_mifta" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter">
-  </a>
-  <a href="https://github.com/tofik-93" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-  </a>
-</p>
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/tofik-mifta-8856452b1/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:tofikmifta97@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail"/>
+</a>
+
+<a href="https://github.com/tofik-93">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
+</a>
+
+</div>
 
 ---
 
 <div align="center">
-  
-<!-- Visitor Counter -->
-<img src="https://komarev.com/ghpvc/?username=tofik-93&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
 
-<!-- Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00a86b,100:013220&height=120&section=footer" alt="Footer" />
+### 💻 Code. Build. Innovate. Repeat.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00a86b,100:013220&height=120&section=footer" width="100%" alt="Footer"/>
 
 </div>
