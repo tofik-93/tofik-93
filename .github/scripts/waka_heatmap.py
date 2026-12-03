@@ -33,6 +33,12 @@ PAD = 16
 SUMMARIES = "https://wakatime.com/api/v1/users/current/summaries?start={start}&end={end}"
 
 
+def fail(msg: str) -> None:
+    """Exit with an error that GitHub shows as an annotation on the run page."""
+    print(f"::error::{msg}")
+    sys.exit(1)
+
+
 def get_json(url: str, token: str):
     """Return (status, json). WakaTime answers 202 while it is still computing stats."""
     req = urllib.request.Request(url, headers={"Authorization": f"Basic {token}"})
@@ -41,7 +47,7 @@ def get_json(url: str, token: str):
             return resp.status, json.load(resp)
     except urllib.error.HTTPError as err:
         body = err.read().decode(errors="replace")[:300]
-        print(f"WakaTime {err.code} for {url.split('?')[0]}: {body}")
+        print(f"::warning::WakaTime {err.code} for {url.split('?')[0]}: {body}")
         return err.code, None
 
 
@@ -49,7 +55,7 @@ def from_insights(token: str) -> dict:
     for attempt in range(6):
         status, payload = get_json(API, token)
         if status == 401:
-            sys.exit("WakaTime says the API key is invalid (401). Re-copy it from "
+            fail("WakaTime says the API key is invalid (401). Re-copy it from "
                      "https://wakatime.com/settings/api-key into the WAKATIME_API_KEY secret.")
         days = (payload or {}).get("data", {}).get("days") or []
         if status == 200 and days:
@@ -191,11 +197,11 @@ def main() -> None:
     else:
         key = os.environ.get("WAKATIME_API_KEY", "")
         if not key.strip():
-            sys.exit("WAKATIME_API_KEY secret is missing. Add it under repo Settings -> "
+            fail("WAKATIME_API_KEY secret is missing. Add it under repo Settings -> "
                      "Secrets and variables -> Actions.")
         days = fetch_days(key, today)
         if not days:
-            sys.exit("WakaTime returned no days; not overwriting the existing heatmap")
+            fail("WakaTime returned no days; not overwriting the existing heatmap")
     os.makedirs(os.path.dirname(out_path) or ".", exist_ok=True)
     with open(out_path, "w", encoding="utf-8") as fh:
         fh.write(render(days, today))
@@ -203,4 +209,7 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as exc:  # surface crashes on the Actions run page
+        fail(f"{type(exc).__name__}: {exc}")
