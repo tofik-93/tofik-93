@@ -1,0 +1,400 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="802" height="200" viewBox="0 0 802 200" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<style>.c{animation:f .6s ease-out both}@keyframes f{from{opacity:0}to{opacity:1}}</style>
+<rect width="802" height="200" rx="10" fill="#0d1117"/>
+<text x="16" y="28" fill="#e6edf3" font-size="15" font-weight="700">ACTIVITY LAST YEAR</text>
+<text x="16" y="86" fill="#8b949e" font-size="11">Mon</text>
+<text x="16" y="114" fill="#8b949e" font-size="11">Wed</text>
+<text x="16" y="142" fill="#8b949e" font-size="11">Fri</text>
+<text x="44" y="54" fill="#8b949e" font-size="11">Dec</text>
+<rect class="c" x="44" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Sun, Dec 07 2025: no activity</title></rect>
+<rect class="c" x="44" y="76" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Mon, Dec 08 2025: no activity</title></rect>
+<rect class="c" x="44" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Tue, Dec 09 2025: no activity</title></rect>
+<rect class="c" x="44" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Wed, Dec 10 2025: no activity</title></rect>
+<rect class="c" x="44" y="118" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Thu, Dec 11 2025: no activity</title></rect>
+<rect class="c" x="44" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Fri, Dec 12 2025: no activity</title></rect>
+<rect class="c" x="44" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Sat, Dec 13 2025: no activity</title></rect>
+<rect class="c" x="58" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:12ms"><title>Sun, Dec 14 2025: no activity</title></rect>
+<rect class="c" x="58" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:12ms"><title>Mon, Dec 15 2025: 3 hrs 10 mins</title></rect>
+<rect class="c" x="58" y="90" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:12ms"><title>Tue, Dec 16 2025: 1 hrs 15 mins</title></rect>
+<rect class="c" x="58" y="104" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:12ms"><title>Wed, Dec 17 2025: 2 hrs 47 mins</title></rect>
+<rect class="c" x="58" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:12ms"><title>Thu, Dec 18 2025: 3 hrs 30 mins</title></rect>
+<rect class="c" x="58" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:12ms"><title>Fri, Dec 19 2025: 3 hrs 30 mins</title></rect>
+<rect class="c" x="58" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:12ms"><title>Sat, Dec 20 2025: no activity</title></rect>
+<rect class="c" x="72" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:24ms"><title>Sun, Dec 21 2025: no activity</title></rect>
+<rect class="c" x="72" y="76" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:24ms"><title>Mon, Dec 22 2025: 2 hrs</title></rect>
+<rect class="c" x="72" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:24ms"><title>Tue, Dec 23 2025: 6 hrs 20 mins</title></rect>
+<rect class="c" x="72" y="104" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:24ms"><title>Wed, Dec 24 2025: 15 mins</title></rect>
+<rect class="c" x="72" y="118" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:24ms"><title>Thu, Dec 25 2025: no activity</title></rect>
+<rect class="c" x="72" y="132" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:24ms"><title>Fri, Dec 26 2025: 1 hrs 14 mins</title></rect>
+<rect class="c" x="72" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:24ms"><title>Sat, Dec 27 2025: no activity</title></rect>
+<rect class="c" x="86" y="62" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:36ms"><title>Sun, Dec 28 2025: 0 mins</title></rect>
+<rect class="c" x="86" y="76" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:36ms"><title>Mon, Dec 29 2025: no activity</title></rect>
+<rect class="c" x="86" y="90" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:36ms"><title>Tue, Dec 30 2025: 27 mins</title></rect>
+<rect class="c" x="86" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:36ms"><title>Wed, Dec 31 2025: 2 hrs 6 mins</title></rect>
+<rect class="c" x="86" y="118" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:36ms"><title>Thu, Jan 01 2026: 36 mins</title></rect>
+<rect class="c" x="86" y="132" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:36ms"><title>Fri, Jan 02 2026: 1 hrs 18 mins</title></rect>
+<rect class="c" x="86" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:36ms"><title>Sat, Jan 03 2026: no activity</title></rect>
+<text x="100" y="54" fill="#8b949e" font-size="11">Jan</text>
+<rect class="c" x="100" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:48ms"><title>Sun, Jan 04 2026: no activity</title></rect>
+<rect class="c" x="100" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:48ms"><title>Mon, Jan 05 2026: 1 hrs 1 mins</title></rect>
+<rect class="c" x="100" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:48ms"><title>Tue, Jan 06 2026: 3 hrs 29 mins</title></rect>
+<rect class="c" x="100" y="104" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:48ms"><title>Wed, Jan 07 2026: 38 mins</title></rect>
+<rect class="c" x="100" y="118" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:48ms"><title>Thu, Jan 08 2026: 18 mins</title></rect>
+<rect class="c" x="100" y="132" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:48ms"><title>Fri, Jan 09 2026: 52 mins</title></rect>
+<rect class="c" x="100" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:48ms"><title>Sat, Jan 10 2026: no activity</title></rect>
+<rect class="c" x="114" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:60ms"><title>Sun, Jan 11 2026: no activity</title></rect>
+<rect class="c" x="114" y="76" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:60ms"><title>Mon, Jan 12 2026: no activity</title></rect>
+<rect class="c" x="114" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:60ms"><title>Tue, Jan 13 2026: no activity</title></rect>
+<rect class="c" x="114" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:60ms"><title>Wed, Jan 14 2026: no activity</title></rect>
+<rect class="c" x="114" y="118" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:60ms"><title>Thu, Jan 15 2026: no activity</title></rect>
+<rect class="c" x="114" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:60ms"><title>Fri, Jan 16 2026: 3 hrs 1 mins</title></rect>
+<rect class="c" x="114" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:60ms"><title>Sat, Jan 17 2026: 1 hrs 10 mins</title></rect>
+<rect class="c" x="128" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:72ms"><title>Sun, Jan 18 2026: no activity</title></rect>
+<rect class="c" x="128" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:72ms"><title>Mon, Jan 19 2026: 1 hrs 18 mins</title></rect>
+<rect class="c" x="128" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:72ms"><title>Tue, Jan 20 2026: no activity</title></rect>
+<rect class="c" x="128" y="104" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:72ms"><title>Wed, Jan 21 2026: 9 mins</title></rect>
+<rect class="c" x="128" y="118" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:72ms"><title>Thu, Jan 22 2026: 2 hrs 16 mins</title></rect>
+<rect class="c" x="128" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:72ms"><title>Fri, Jan 23 2026: no activity</title></rect>
+<rect class="c" x="128" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:72ms"><title>Sat, Jan 24 2026: 1 hrs 57 mins</title></rect>
+<rect class="c" x="142" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:84ms"><title>Sun, Jan 25 2026: no activity</title></rect>
+<rect class="c" x="142" y="76" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:84ms"><title>Mon, Jan 26 2026: 1 hrs 52 mins</title></rect>
+<rect class="c" x="142" y="90" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:84ms"><title>Tue, Jan 27 2026: 1 hrs 2 mins</title></rect>
+<rect class="c" x="142" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:84ms"><title>Wed, Jan 28 2026: 2 hrs 3 mins</title></rect>
+<rect class="c" x="142" y="118" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:84ms"><title>Thu, Jan 29 2026: 19 mins</title></rect>
+<rect class="c" x="142" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:84ms"><title>Fri, Jan 30 2026: no activity</title></rect>
+<rect class="c" x="142" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:84ms"><title>Sat, Jan 31 2026: no activity</title></rect>
+<text x="156" y="54" fill="#8b949e" font-size="11">Feb</text>
+<rect class="c" x="156" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:96ms"><title>Sun, Feb 01 2026: no activity</title></rect>
+<rect class="c" x="156" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:96ms"><title>Mon, Feb 02 2026: 1 hrs 16 mins</title></rect>
+<rect class="c" x="156" y="90" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:96ms"><title>Tue, Feb 03 2026: 23 mins</title></rect>
+<rect class="c" x="156" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:96ms"><title>Wed, Feb 04 2026: no activity</title></rect>
+<rect class="c" x="156" y="118" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:96ms"><title>Thu, Feb 05 2026: 47 mins</title></rect>
+<rect class="c" x="156" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:96ms"><title>Fri, Feb 06 2026: no activity</title></rect>
+<rect class="c" x="156" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:96ms"><title>Sat, Feb 07 2026: no activity</title></rect>
+<rect class="c" x="170" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:108ms"><title>Sun, Feb 08 2026: no activity</title></rect>
+<rect class="c" x="170" y="76" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:108ms"><title>Mon, Feb 09 2026: no activity</title></rect>
+<rect class="c" x="170" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:108ms"><title>Tue, Feb 10 2026: no activity</title></rect>
+<rect class="c" x="170" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:108ms"><title>Wed, Feb 11 2026: no activity</title></rect>
+<rect class="c" x="170" y="118" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:108ms"><title>Thu, Feb 12 2026: no activity</title></rect>
+<rect class="c" x="170" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:108ms"><title>Fri, Feb 13 2026: no activity</title></rect>
+<rect class="c" x="170" y="146" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:108ms"><title>Sat, Feb 14 2026: 12 mins</title></rect>
+<rect class="c" x="184" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:120ms"><title>Sun, Feb 15 2026: no activity</title></rect>
+<rect class="c" x="184" y="76" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:120ms"><title>Mon, Feb 16 2026: no activity</title></rect>
+<rect class="c" x="184" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:120ms"><title>Tue, Feb 17 2026: no activity</title></rect>
+<rect class="c" x="184" y="104" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:120ms"><title>Wed, Feb 18 2026: 1 mins</title></rect>
+<rect class="c" x="184" y="118" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:120ms"><title>Thu, Feb 19 2026: no activity</title></rect>
+<rect class="c" x="184" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:120ms"><title>Fri, Feb 20 2026: no activity</title></rect>
+<rect class="c" x="184" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:120ms"><title>Sat, Feb 21 2026: 1 hrs 8 mins</title></rect>
+<rect class="c" x="198" y="62" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:132ms"><title>Sun, Feb 22 2026: 17 mins</title></rect>
+<rect class="c" x="198" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:132ms"><title>Mon, Feb 23 2026: 1 hrs 10 mins</title></rect>
+<rect class="c" x="198" y="90" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:132ms"><title>Tue, Feb 24 2026: 5 mins</title></rect>
+<rect class="c" x="198" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:132ms"><title>Wed, Feb 25 2026: no activity</title></rect>
+<rect class="c" x="198" y="118" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:132ms"><title>Thu, Feb 26 2026: no activity</title></rect>
+<rect class="c" x="198" y="132" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:132ms"><title>Fri, Feb 27 2026: 3 mins</title></rect>
+<rect class="c" x="198" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:132ms"><title>Sat, Feb 28 2026: 1 hrs 42 mins</title></rect>
+<text x="212" y="54" fill="#8b949e" font-size="11">Mar</text>
+<rect class="c" x="212" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:144ms"><title>Sun, Mar 01 2026: no activity</title></rect>
+<rect class="c" x="212" y="76" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:144ms"><title>Mon, Mar 02 2026: no activity</title></rect>
+<rect class="c" x="212" y="90" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:144ms"><title>Tue, Mar 03 2026: 1 hrs 10 mins</title></rect>
+<rect class="c" x="212" y="104" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:144ms"><title>Wed, Mar 04 2026: 53 mins</title></rect>
+<rect class="c" x="212" y="118" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:144ms"><title>Thu, Mar 05 2026: 1 hrs 19 mins</title></rect>
+<rect class="c" x="212" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:144ms"><title>Fri, Mar 06 2026: no activity</title></rect>
+<rect class="c" x="212" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:144ms"><title>Sat, Mar 07 2026: no activity</title></rect>
+<rect class="c" x="226" y="62" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:156ms"><title>Sun, Mar 08 2026: 25 mins</title></rect>
+<rect class="c" x="226" y="76" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:156ms"><title>Mon, Mar 09 2026: 25 mins</title></rect>
+<rect class="c" x="226" y="90" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:156ms"><title>Tue, Mar 10 2026: 1 hrs 4 mins</title></rect>
+<rect class="c" x="226" y="104" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:156ms"><title>Wed, Mar 11 2026: 17 mins</title></rect>
+<rect class="c" x="226" y="118" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:156ms"><title>Thu, Mar 12 2026: 12 mins</title></rect>
+<rect class="c" x="226" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:156ms"><title>Fri, Mar 13 2026: no activity</title></rect>
+<rect class="c" x="226" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:156ms"><title>Sat, Mar 14 2026: no activity</title></rect>
+<rect class="c" x="240" y="62" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:168ms"><title>Sun, Mar 15 2026: 2 hrs 55 mins</title></rect>
+<rect class="c" x="240" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:168ms"><title>Mon, Mar 16 2026: 50 mins</title></rect>
+<rect class="c" x="240" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:168ms"><title>Tue, Mar 17 2026: no activity</title></rect>
+<rect class="c" x="240" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:168ms"><title>Wed, Mar 18 2026: no activity</title></rect>
+<rect class="c" x="240" y="118" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:168ms"><title>Thu, Mar 19 2026: no activity</title></rect>
+<rect class="c" x="240" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:168ms"><title>Fri, Mar 20 2026: no activity</title></rect>
+<rect class="c" x="240" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:168ms"><title>Sat, Mar 21 2026: 1 hrs 37 mins</title></rect>
+<rect class="c" x="254" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:180ms"><title>Sun, Mar 22 2026: no activity</title></rect>
+<rect class="c" x="254" y="76" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:180ms"><title>Mon, Mar 23 2026: no activity</title></rect>
+<rect class="c" x="254" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:180ms"><title>Tue, Mar 24 2026: no activity</title></rect>
+<rect class="c" x="254" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:180ms"><title>Wed, Mar 25 2026: no activity</title></rect>
+<rect class="c" x="254" y="118" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:180ms"><title>Thu, Mar 26 2026: 11 mins</title></rect>
+<rect class="c" x="254" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:180ms"><title>Fri, Mar 27 2026: no activity</title></rect>
+<rect class="c" x="254" y="146" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:180ms"><title>Sat, Mar 28 2026: 25 mins</title></rect>
+<rect class="c" x="268" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:192ms"><title>Sun, Mar 29 2026: no activity</title></rect>
+<rect class="c" x="268" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:192ms"><title>Mon, Mar 30 2026: 46 mins</title></rect>
+<rect class="c" x="268" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:192ms"><title>Tue, Mar 31 2026: 5 hrs 42 mins</title></rect>
+<rect class="c" x="268" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:192ms"><title>Wed, Apr 01 2026: 2 hrs 40 mins</title></rect>
+<rect class="c" x="268" y="118" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:192ms"><title>Thu, Apr 02 2026: 33 mins</title></rect>
+<rect class="c" x="268" y="132" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:192ms"><title>Fri, Apr 03 2026: 2 hrs 41 mins</title></rect>
+<rect class="c" x="268" y="146" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:192ms"><title>Sat, Apr 04 2026: 2 hrs 52 mins</title></rect>
+<text x="282" y="54" fill="#8b949e" font-size="11">Apr</text>
+<rect class="c" x="282" y="62" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:204ms"><title>Sun, Apr 05 2026: 51 mins</title></rect>
+<rect class="c" x="282" y="76" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:204ms"><title>Mon, Apr 06 2026: 1 hrs 51 mins</title></rect>
+<rect class="c" x="282" y="90" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:204ms"><title>Tue, Apr 07 2026: 8 mins</title></rect>
+<rect class="c" x="282" y="104" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:204ms"><title>Wed, Apr 08 2026: 25 mins</title></rect>
+<rect class="c" x="282" y="118" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:204ms"><title>Thu, Apr 09 2026: 47 mins</title></rect>
+<rect class="c" x="282" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:204ms"><title>Fri, Apr 10 2026: no activity</title></rect>
+<rect class="c" x="282" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:204ms"><title>Sat, Apr 11 2026: 1 hrs 34 mins</title></rect>
+<rect class="c" x="296" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:216ms"><title>Sun, Apr 12 2026: no activity</title></rect>
+<rect class="c" x="296" y="76" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:216ms"><title>Mon, Apr 13 2026: 39 mins</title></rect>
+<rect class="c" x="296" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:216ms"><title>Tue, Apr 14 2026: no activity</title></rect>
+<rect class="c" x="296" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:216ms"><title>Wed, Apr 15 2026: 2 hrs 30 mins</title></rect>
+<rect class="c" x="296" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:216ms"><title>Thu, Apr 16 2026: 4 hrs 16 mins</title></rect>
+<rect class="c" x="296" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:216ms"><title>Fri, Apr 17 2026: 3 hrs</title></rect>
+<rect class="c" x="296" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:216ms"><title>Sat, Apr 18 2026: no activity</title></rect>
+<rect class="c" x="310" y="62" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:228ms"><title>Sun, Apr 19 2026: 17 mins</title></rect>
+<rect class="c" x="310" y="76" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:228ms"><title>Mon, Apr 20 2026: 2 hrs 33 mins</title></rect>
+<rect class="c" x="310" y="90" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:228ms"><title>Tue, Apr 21 2026: 28 mins</title></rect>
+<rect class="c" x="310" y="104" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:228ms"><title>Wed, Apr 22 2026: 3 hrs 33 mins</title></rect>
+<rect class="c" x="310" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:228ms"><title>Thu, Apr 23 2026: 3 hrs 50 mins</title></rect>
+<rect class="c" x="310" y="132" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:228ms"><title>Fri, Apr 24 2026: 1 hrs 50 mins</title></rect>
+<rect class="c" x="310" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:228ms"><title>Sat, Apr 25 2026: no activity</title></rect>
+<rect class="c" x="324" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:240ms"><title>Sun, Apr 26 2026: no activity</title></rect>
+<rect class="c" x="324" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:240ms"><title>Mon, Apr 27 2026: 4 hrs 23 mins</title></rect>
+<rect class="c" x="324" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:240ms"><title>Tue, Apr 28 2026: 5 hrs 43 mins</title></rect>
+<rect class="c" x="324" y="104" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:240ms"><title>Wed, Apr 29 2026: 4 hrs 17 mins</title></rect>
+<rect class="c" x="324" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:240ms"><title>Thu, Apr 30 2026: 3 hrs 29 mins</title></rect>
+<rect class="c" x="324" y="132" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:240ms"><title>Fri, May 01 2026: 28 mins</title></rect>
+<rect class="c" x="324" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:240ms"><title>Sat, May 02 2026: no activity</title></rect>
+<text x="338" y="54" fill="#8b949e" font-size="11">May</text>
+<rect class="c" x="338" y="62" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:252ms"><title>Sun, May 03 2026: 15 mins</title></rect>
+<rect class="c" x="338" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:252ms"><title>Mon, May 04 2026: 50 mins</title></rect>
+<rect class="c" x="338" y="90" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:252ms"><title>Tue, May 05 2026: 20 mins</title></rect>
+<rect class="c" x="338" y="104" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:252ms"><title>Wed, May 06 2026: 3 hrs 19 mins</title></rect>
+<rect class="c" x="338" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:252ms"><title>Thu, May 07 2026: 3 hrs</title></rect>
+<rect class="c" x="338" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:252ms"><title>Fri, May 08 2026: 3 hrs 27 mins</title></rect>
+<rect class="c" x="338" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:252ms"><title>Sat, May 09 2026: 1 hrs 59 mins</title></rect>
+<rect class="c" x="352" y="62" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:264ms"><title>Sun, May 10 2026: 2 hrs 3 mins</title></rect>
+<rect class="c" x="352" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:264ms"><title>Mon, May 11 2026: 42 mins</title></rect>
+<rect class="c" x="352" y="90" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:264ms"><title>Tue, May 12 2026: 2 hrs 5 mins</title></rect>
+<rect class="c" x="352" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:264ms"><title>Wed, May 13 2026: 2 hrs 29 mins</title></rect>
+<rect class="c" x="352" y="118" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:264ms"><title>Thu, May 14 2026: 1 hrs 21 mins</title></rect>
+<rect class="c" x="352" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:264ms"><title>Fri, May 15 2026: 4 hrs 29 mins</title></rect>
+<rect class="c" x="352" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:264ms"><title>Sat, May 16 2026: 1 hrs 3 mins</title></rect>
+<rect class="c" x="366" y="62" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:276ms"><title>Sun, May 17 2026: 1 hrs 28 mins</title></rect>
+<rect class="c" x="366" y="76" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:276ms"><title>Mon, May 18 2026: 2 hrs 28 mins</title></rect>
+<rect class="c" x="366" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:276ms"><title>Tue, May 19 2026: 3 hrs 49 mins</title></rect>
+<rect class="c" x="366" y="104" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:276ms"><title>Wed, May 20 2026: 1 hrs 7 mins</title></rect>
+<rect class="c" x="366" y="118" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:276ms"><title>Thu, May 21 2026: 2 hrs 18 mins</title></rect>
+<rect class="c" x="366" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:276ms"><title>Fri, May 22 2026: 6 hrs 15 mins</title></rect>
+<rect class="c" x="366" y="146" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:276ms"><title>Sat, May 23 2026: 5 hrs 23 mins</title></rect>
+<rect class="c" x="380" y="62" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:288ms"><title>Sun, May 24 2026: 7 mins</title></rect>
+<rect class="c" x="380" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:288ms"><title>Mon, May 25 2026: 5 hrs 48 mins</title></rect>
+<rect class="c" x="380" y="90" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:288ms"><title>Tue, May 26 2026: 1 hrs 22 mins</title></rect>
+<rect class="c" x="380" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:288ms"><title>Wed, May 27 2026: no activity</title></rect>
+<rect class="c" x="380" y="118" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:288ms"><title>Thu, May 28 2026: 7 mins</title></rect>
+<rect class="c" x="380" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:288ms"><title>Fri, May 29 2026: 4 hrs 6 mins</title></rect>
+<rect class="c" x="380" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:288ms"><title>Sat, May 30 2026: 1 hrs 38 mins</title></rect>
+<rect class="c" x="394" y="62" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:300ms"><title>Sun, May 31 2026: 3 hrs 27 mins</title></rect>
+<rect class="c" x="394" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:300ms"><title>Mon, Jun 01 2026: 3 hrs 54 mins</title></rect>
+<rect class="c" x="394" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:300ms"><title>Tue, Jun 02 2026: 3 hrs 30 mins</title></rect>
+<rect class="c" x="394" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:300ms"><title>Wed, Jun 03 2026: 2 hrs 19 mins</title></rect>
+<rect class="c" x="394" y="118" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:300ms"><title>Thu, Jun 04 2026: 47 mins</title></rect>
+<rect class="c" x="394" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:300ms"><title>Fri, Jun 05 2026: 5 hrs 3 mins</title></rect>
+<rect class="c" x="394" y="146" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:300ms"><title>Sat, Jun 06 2026: 6 hrs 14 mins</title></rect>
+<text x="408" y="54" fill="#8b949e" font-size="11">Jun</text>
+<rect class="c" x="408" y="62" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:312ms"><title>Sun, Jun 07 2026: 6 hrs 51 mins</title></rect>
+<rect class="c" x="408" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:312ms"><title>Mon, Jun 08 2026: 5 hrs 6 mins</title></rect>
+<rect class="c" x="408" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:312ms"><title>Tue, Jun 09 2026: 4 hrs 27 mins</title></rect>
+<rect class="c" x="408" y="104" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:312ms"><title>Wed, Jun 10 2026: 44 mins</title></rect>
+<rect class="c" x="408" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:312ms"><title>Thu, Jun 11 2026: 4 hrs 54 mins</title></rect>
+<rect class="c" x="408" y="132" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:312ms"><title>Fri, Jun 12 2026: 2 hrs 36 mins</title></rect>
+<rect class="c" x="408" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:312ms"><title>Sat, Jun 13 2026: 1 hrs 38 mins</title></rect>
+<rect class="c" x="422" y="62" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:324ms"><title>Sun, Jun 14 2026: 4 hrs 58 mins</title></rect>
+<rect class="c" x="422" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:324ms"><title>Mon, Jun 15 2026: 5 hrs 3 mins</title></rect>
+<rect class="c" x="422" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:324ms"><title>Tue, Jun 16 2026: 3 hrs 9 mins</title></rect>
+<rect class="c" x="422" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:324ms"><title>Wed, Jun 17 2026: 2 hrs 21 mins</title></rect>
+<rect class="c" x="422" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:324ms"><title>Thu, Jun 18 2026: 2 hrs 59 mins</title></rect>
+<rect class="c" x="422" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:324ms"><title>Fri, Jun 19 2026: 2 hrs 46 mins</title></rect>
+<rect class="c" x="422" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:324ms"><title>Sat, Jun 20 2026: 2 hrs 10 mins</title></rect>
+<rect class="c" x="436" y="62" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:336ms"><title>Sun, Jun 21 2026: 1 hrs 25 mins</title></rect>
+<rect class="c" x="436" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:336ms"><title>Mon, Jun 22 2026: 5 hrs 20 mins</title></rect>
+<rect class="c" x="436" y="90" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:336ms"><title>Tue, Jun 23 2026: 1 hrs 5 mins</title></rect>
+<rect class="c" x="436" y="104" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:336ms"><title>Wed, Jun 24 2026: 3 hrs 37 mins</title></rect>
+<rect class="c" x="436" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:336ms"><title>Thu, Jun 25 2026: 5 hrs 21 mins</title></rect>
+<rect class="c" x="436" y="132" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:336ms"><title>Fri, Jun 26 2026: 46 mins</title></rect>
+<rect class="c" x="436" y="146" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:336ms"><title>Sat, Jun 27 2026: 15 mins</title></rect>
+<rect class="c" x="450" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:348ms"><title>Sun, Jun 28 2026: no activity</title></rect>
+<rect class="c" x="450" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:348ms"><title>Mon, Jun 29 2026: 4 hrs 34 mins</title></rect>
+<rect class="c" x="450" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:348ms"><title>Tue, Jun 30 2026: 4 hrs 25 mins</title></rect>
+<rect class="c" x="450" y="104" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:348ms"><title>Wed, Jul 01 2026: 5 hrs 52 mins</title></rect>
+<rect class="c" x="450" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:348ms"><title>Thu, Jul 02 2026: 4 hrs 48 mins</title></rect>
+<rect class="c" x="450" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:348ms"><title>Fri, Jul 03 2026: 5 hrs 16 mins</title></rect>
+<rect class="c" x="450" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:348ms"><title>Sat, Jul 04 2026: 1 hrs 23 mins</title></rect>
+<text x="464" y="54" fill="#8b949e" font-size="11">Jul</text>
+<rect class="c" x="464" y="62" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:360ms"><title>Sun, Jul 05 2026: 4 hrs 10 mins</title></rect>
+<rect class="c" x="464" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:360ms"><title>Mon, Jul 06 2026: 5 hrs 10 mins</title></rect>
+<rect class="c" x="464" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:360ms"><title>Tue, Jul 07 2026: 4 hrs 35 mins</title></rect>
+<rect class="c" x="464" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:360ms"><title>Wed, Jul 08 2026: 1 hrs 47 mins</title></rect>
+<rect class="c" x="464" y="118" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:360ms"><title>Thu, Jul 09 2026: 6 mins</title></rect>
+<rect class="c" x="464" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:360ms"><title>Fri, Jul 10 2026: 7 hrs 23 mins</title></rect>
+<rect class="c" x="464" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:360ms"><title>Sat, Jul 11 2026: 1 hrs 44 mins</title></rect>
+<rect class="c" x="478" y="62" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:372ms"><title>Sun, Jul 12 2026: 39 mins</title></rect>
+<rect class="c" x="478" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:372ms"><title>Mon, Jul 13 2026: 3 hrs 24 mins</title></rect>
+<rect class="c" x="478" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:372ms"><title>Tue, Jul 14 2026: 6 hrs 20 mins</title></rect>
+<rect class="c" x="478" y="104" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:372ms"><title>Wed, Jul 15 2026: 4 hrs 48 mins</title></rect>
+<rect class="c" x="478" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:372ms"><title>Thu, Jul 16 2026: 7 hrs 9 mins</title></rect>
+<rect class="c" x="478" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:372ms"><title>Fri, Jul 17 2026: 7 hrs 21 mins</title></rect>
+<rect class="c" x="478" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:372ms"><title>Sat, Jul 18 2026: 2 hrs 40 mins</title></rect>
+<rect class="c" x="492" y="62" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:384ms"><title>Sun, Jul 19 2026: 24 mins</title></rect>
+<rect class="c" x="492" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:384ms"><title>Mon, Jul 20 2026: 6 hrs 44 mins</title></rect>
+<rect class="c" x="492" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:384ms"><title>Tue, Jul 21 2026: 6 hrs 24 mins</title></rect>
+<rect class="c" x="492" y="104" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:384ms"><title>Wed, Jul 22 2026: 6 hrs 3 mins</title></rect>
+<rect class="c" x="492" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:384ms"><title>Thu, Jul 23 2026: 4 hrs 48 mins</title></rect>
+<rect class="c" x="492" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:384ms"><title>Fri, Jul 24 2026: 5 hrs 7 mins</title></rect>
+<rect class="c" x="492" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:384ms"><title>Sat, Jul 25 2026: 58 mins</title></rect>
+<rect class="c" x="506" y="62" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:396ms"><title>Sun, Jul 26 2026: 3 hrs 40 mins</title></rect>
+<rect class="c" x="506" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:396ms"><title>Mon, Jul 27 2026: 6 hrs 33 mins</title></rect>
+<rect class="c" x="506" y="90" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:396ms"><title>Tue, Jul 28 2026: 44 mins</title></rect>
+<rect class="c" x="506" y="104" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:396ms"><title>Wed, Jul 29 2026: 47 mins</title></rect>
+<rect class="c" x="506" y="118" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:396ms"><title>Thu, Jul 30 2026: 49 mins</title></rect>
+<rect class="c" x="506" y="132" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:396ms"><title>Fri, Jul 31 2026: 1 hrs</title></rect>
+<rect class="c" x="506" y="146" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:396ms"><title>Sat, Aug 01 2026: 5 mins</title></rect>
+<text x="520" y="54" fill="#8b949e" font-size="11">Aug</text>
+<rect class="c" x="520" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:408ms"><title>Sun, Aug 02 2026: no activity</title></rect>
+<rect class="c" x="520" y="76" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:408ms"><title>Mon, Aug 03 2026: no activity</title></rect>
+<rect class="c" x="520" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:408ms"><title>Tue, Aug 04 2026: no activity</title></rect>
+<rect class="c" x="520" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:408ms"><title>Wed, Aug 05 2026: no activity</title></rect>
+<rect class="c" x="520" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:408ms"><title>Thu, Aug 06 2026: 3 hrs 6 mins</title></rect>
+<rect class="c" x="520" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:408ms"><title>Fri, Aug 07 2026: 3 hrs 32 mins</title></rect>
+<rect class="c" x="520" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:408ms"><title>Sat, Aug 08 2026: 1 hrs 22 mins</title></rect>
+<rect class="c" x="534" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:420ms"><title>Sun, Aug 09 2026: no activity</title></rect>
+<rect class="c" x="534" y="76" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:420ms"><title>Mon, Aug 10 2026: no activity</title></rect>
+<rect class="c" x="534" y="90" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:420ms"><title>Tue, Aug 11 2026: 2 mins</title></rect>
+<rect class="c" x="534" y="104" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:420ms"><title>Wed, Aug 12 2026: 29 mins</title></rect>
+<rect class="c" x="534" y="118" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:420ms"><title>Thu, Aug 13 2026: 45 mins</title></rect>
+<rect class="c" x="534" y="132" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:420ms"><title>Fri, Aug 14 2026: 2 hrs</title></rect>
+<rect class="c" x="534" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:420ms"><title>Sat, Aug 15 2026: 2 hrs 20 mins</title></rect>
+<rect class="c" x="548" y="62" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:432ms"><title>Sun, Aug 16 2026: 5 hrs 48 mins</title></rect>
+<rect class="c" x="548" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:432ms"><title>Mon, Aug 17 2026: 3 hrs 24 mins</title></rect>
+<rect class="c" x="548" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:432ms"><title>Tue, Aug 18 2026: 7 hrs 1 mins</title></rect>
+<rect class="c" x="548" y="104" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:432ms"><title>Wed, Aug 19 2026: 4 hrs 39 mins</title></rect>
+<rect class="c" x="548" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:432ms"><title>Thu, Aug 20 2026: 4 hrs 10 mins</title></rect>
+<rect class="c" x="548" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:432ms"><title>Fri, Aug 21 2026: 3 hrs 29 mins</title></rect>
+<rect class="c" x="548" y="146" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:432ms"><title>Sat, Aug 22 2026: 11 mins</title></rect>
+<rect class="c" x="562" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:444ms"><title>Sun, Aug 23 2026: no activity</title></rect>
+<rect class="c" x="562" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:444ms"><title>Mon, Aug 24 2026: 4 hrs 5 mins</title></rect>
+<rect class="c" x="562" y="90" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:444ms"><title>Tue, Aug 25 2026: 1 mins</title></rect>
+<rect class="c" x="562" y="104" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:444ms"><title>Wed, Aug 26 2026: 1 hrs 3 mins</title></rect>
+<rect class="c" x="562" y="118" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:444ms"><title>Thu, Aug 27 2026: 1 hrs 44 mins</title></rect>
+<rect class="c" x="562" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:444ms"><title>Fri, Aug 28 2026: no activity</title></rect>
+<rect class="c" x="562" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:444ms"><title>Sat, Aug 29 2026: 2 hrs 5 mins</title></rect>
+<rect class="c" x="576" y="62" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:456ms"><title>Sun, Aug 30 2026: 1 hrs 51 mins</title></rect>
+<rect class="c" x="576" y="76" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:456ms"><title>Mon, Aug 31 2026: 37 mins</title></rect>
+<rect class="c" x="576" y="90" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:456ms"><title>Tue, Sep 01 2026: 1 hrs 41 mins</title></rect>
+<rect class="c" x="576" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:456ms"><title>Wed, Sep 02 2026: 1 hrs 55 mins</title></rect>
+<rect class="c" x="576" y="118" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:456ms"><title>Thu, Sep 03 2026: 1 hrs 49 mins</title></rect>
+<rect class="c" x="576" y="132" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:456ms"><title>Fri, Sep 04 2026: 1 hrs 38 mins</title></rect>
+<rect class="c" x="576" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:456ms"><title>Sat, Sep 05 2026: 1 hrs 17 mins</title></rect>
+<text x="590" y="54" fill="#8b949e" font-size="11">Sep</text>
+<rect class="c" x="590" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:468ms"><title>Sun, Sep 06 2026: no activity</title></rect>
+<rect class="c" x="590" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:468ms"><title>Mon, Sep 07 2026: 5 hrs 58 mins</title></rect>
+<rect class="c" x="590" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:468ms"><title>Tue, Sep 08 2026: 7 hrs 40 mins</title></rect>
+<rect class="c" x="590" y="104" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:468ms"><title>Wed, Sep 09 2026: 5 hrs 11 mins</title></rect>
+<rect class="c" x="590" y="118" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:468ms"><title>Thu, Sep 10 2026: 1 hrs 55 mins</title></rect>
+<rect class="c" x="590" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:468ms"><title>Fri, Sep 11 2026: no activity</title></rect>
+<rect class="c" x="590" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:468ms"><title>Sat, Sep 12 2026: 39 mins</title></rect>
+<rect class="c" x="604" y="62" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:480ms"><title>Sun, Sep 13 2026: 2 hrs 47 mins</title></rect>
+<rect class="c" x="604" y="76" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:480ms"><title>Mon, Sep 14 2026: 1 hrs 54 mins</title></rect>
+<rect class="c" x="604" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:480ms"><title>Tue, Sep 15 2026: 5 hrs 20 mins</title></rect>
+<rect class="c" x="604" y="104" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:480ms"><title>Wed, Sep 16 2026: 3 hrs 13 mins</title></rect>
+<rect class="c" x="604" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:480ms"><title>Thu, Sep 17 2026: 4 hrs 10 mins</title></rect>
+<rect class="c" x="604" y="132" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:480ms"><title>Fri, Sep 18 2026: 1 hrs 12 mins</title></rect>
+<rect class="c" x="604" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:480ms"><title>Sat, Sep 19 2026: 1 hrs 11 mins</title></rect>
+<rect class="c" x="618" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:492ms"><title>Sun, Sep 20 2026: no activity</title></rect>
+<rect class="c" x="618" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:492ms"><title>Mon, Sep 21 2026: 46 mins</title></rect>
+<rect class="c" x="618" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:492ms"><title>Tue, Sep 22 2026: 2 hrs 48 mins</title></rect>
+<rect class="c" x="618" y="104" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:492ms"><title>Wed, Sep 23 2026: 3 hrs 34 mins</title></rect>
+<rect class="c" x="618" y="118" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:492ms"><title>Thu, Sep 24 2026: 2 hrs 20 mins</title></rect>
+<rect class="c" x="618" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:492ms"><title>Fri, Sep 25 2026: 4 hrs 15 mins</title></rect>
+<rect class="c" x="618" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:492ms"><title>Sat, Sep 26 2026: 1 hrs 34 mins</title></rect>
+<rect class="c" x="632" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:504ms"><title>Sun, Sep 27 2026: no activity</title></rect>
+<rect class="c" x="632" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:504ms"><title>Mon, Sep 28 2026: 3 hrs 35 mins</title></rect>
+<rect class="c" x="632" y="90" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:504ms"><title>Tue, Sep 29 2026: 24 mins</title></rect>
+<rect class="c" x="632" y="104" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:504ms"><title>Wed, Sep 30 2026: 4 hrs 23 mins</title></rect>
+<rect class="c" x="632" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:504ms"><title>Thu, Oct 01 2026: 3 hrs 15 mins</title></rect>
+<rect class="c" x="632" y="132" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:504ms"><title>Fri, Oct 02 2026: 2 hrs 1 mins</title></rect>
+<rect class="c" x="632" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:504ms"><title>Sat, Oct 03 2026: no activity</title></rect>
+<text x="646" y="54" fill="#8b949e" font-size="11">Oct</text>
+<rect class="c" x="646" y="62" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:516ms"><title>Sun, Oct 04 2026: 2 hrs 41 mins</title></rect>
+<rect class="c" x="646" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:516ms"><title>Mon, Oct 05 2026: 3 hrs 57 mins</title></rect>
+<rect class="c" x="646" y="90" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:516ms"><title>Tue, Oct 06 2026: 48 mins</title></rect>
+<rect class="c" x="646" y="104" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:516ms"><title>Wed, Oct 07 2026: 1 hrs 8 mins</title></rect>
+<rect class="c" x="646" y="118" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:516ms"><title>Thu, Oct 08 2026: 1 hrs 28 mins</title></rect>
+<rect class="c" x="646" y="132" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:516ms"><title>Fri, Oct 09 2026: 25 mins</title></rect>
+<rect class="c" x="646" y="146" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:516ms"><title>Sat, Oct 10 2026: 1 mins</title></rect>
+<rect class="c" x="660" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:528ms"><title>Sun, Oct 11 2026: no activity</title></rect>
+<rect class="c" x="660" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:528ms"><title>Mon, Oct 12 2026: 59 mins</title></rect>
+<rect class="c" x="660" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:528ms"><title>Tue, Oct 13 2026: 3 hrs 30 mins</title></rect>
+<rect class="c" x="660" y="104" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:528ms"><title>Wed, Oct 14 2026: 27 mins</title></rect>
+<rect class="c" x="660" y="118" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:528ms"><title>Thu, Oct 15 2026: 1 hrs 37 mins</title></rect>
+<rect class="c" x="660" y="132" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:528ms"><title>Fri, Oct 16 2026: 2 hrs 27 mins</title></rect>
+<rect class="c" x="660" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:528ms"><title>Sat, Oct 17 2026: no activity</title></rect>
+<rect class="c" x="674" y="62" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:540ms"><title>Sun, Oct 18 2026: 10 mins</title></rect>
+<rect class="c" x="674" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:540ms"><title>Mon, Oct 19 2026: 3 hrs 17 mins</title></rect>
+<rect class="c" x="674" y="90" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:540ms"><title>Tue, Oct 20 2026: 1 hrs 32 mins</title></rect>
+<rect class="c" x="674" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:540ms"><title>Wed, Oct 21 2026: 2 hrs 34 mins</title></rect>
+<rect class="c" x="674" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:540ms"><title>Thu, Oct 22 2026: 2 hrs 48 mins</title></rect>
+<rect class="c" x="674" y="132" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:540ms"><title>Fri, Oct 23 2026: 1 hrs 41 mins</title></rect>
+<rect class="c" x="674" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:540ms"><title>Sat, Oct 24 2026: 58 mins</title></rect>
+<rect class="c" x="688" y="62" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:552ms"><title>Sun, Oct 25 2026: 1 hrs 54 mins</title></rect>
+<rect class="c" x="688" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:552ms"><title>Mon, Oct 26 2026: 3 hrs 23 mins</title></rect>
+<rect class="c" x="688" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:552ms"><title>Tue, Oct 27 2026: 2 hrs 52 mins</title></rect>
+<rect class="c" x="688" y="104" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:552ms"><title>Wed, Oct 28 2026: 4 hrs 6 mins</title></rect>
+<rect class="c" x="688" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:552ms"><title>Thu, Oct 29 2026: 2 hrs 58 mins</title></rect>
+<rect class="c" x="688" y="132" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:552ms"><title>Fri, Oct 30 2026: 1 hrs 38 mins</title></rect>
+<rect class="c" x="688" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:552ms"><title>Sat, Oct 31 2026: 52 mins</title></rect>
+<text x="702" y="54" fill="#8b949e" font-size="11">Nov</text>
+<rect class="c" x="702" y="62" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:564ms"><title>Sun, Nov 01 2026: 25 mins</title></rect>
+<rect class="c" x="702" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:564ms"><title>Mon, Nov 02 2026: 3 hrs 13 mins</title></rect>
+<rect class="c" x="702" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:564ms"><title>Tue, Nov 03 2026: 3 hrs 15 mins</title></rect>
+<rect class="c" x="702" y="104" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:564ms"><title>Wed, Nov 04 2026: 42 mins</title></rect>
+<rect class="c" x="702" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:564ms"><title>Thu, Nov 05 2026: 3 hrs 14 mins</title></rect>
+<rect class="c" x="702" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:564ms"><title>Fri, Nov 06 2026: 4 hrs 13 mins</title></rect>
+<rect class="c" x="702" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:564ms"><title>Sat, Nov 07 2026: 2 hrs 26 mins</title></rect>
+<rect class="c" x="716" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:576ms"><title>Sun, Nov 08 2026: no activity</title></rect>
+<rect class="c" x="716" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:576ms"><title>Mon, Nov 09 2026: 3 hrs 10 mins</title></rect>
+<rect class="c" x="716" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:576ms"><title>Tue, Nov 10 2026: 5 hrs 29 mins</title></rect>
+<rect class="c" x="716" y="104" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:576ms"><title>Wed, Nov 11 2026: 3 hrs 44 mins</title></rect>
+<rect class="c" x="716" y="118" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:576ms"><title>Thu, Nov 12 2026: 3 hrs 47 mins</title></rect>
+<rect class="c" x="716" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:576ms"><title>Fri, Nov 13 2026: 3 hrs 49 mins</title></rect>
+<rect class="c" x="716" y="146" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:576ms"><title>Sat, Nov 14 2026: 31 mins</title></rect>
+<rect class="c" x="730" y="62" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:588ms"><title>Sun, Nov 15 2026: 12 mins</title></rect>
+<rect class="c" x="730" y="76" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:588ms"><title>Mon, Nov 16 2026: 33 mins</title></rect>
+<rect class="c" x="730" y="90" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:588ms"><title>Tue, Nov 17 2026: 12 mins</title></rect>
+<rect class="c" x="730" y="104" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:588ms"><title>Wed, Nov 18 2026: 14 mins</title></rect>
+<rect class="c" x="730" y="118" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:588ms"><title>Thu, Nov 19 2026: 2 mins</title></rect>
+<rect class="c" x="730" y="132" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:588ms"><title>Fri, Nov 20 2026: 11 mins</title></rect>
+<rect class="c" x="730" y="146" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:588ms"><title>Sat, Nov 21 2026: 10 mins</title></rect>
+<rect class="c" x="744" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:600ms"><title>Sun, Nov 22 2026: no activity</title></rect>
+<rect class="c" x="744" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:600ms"><title>Mon, Nov 23 2026: 1 hrs 12 mins</title></rect>
+<rect class="c" x="744" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:600ms"><title>Tue, Nov 24 2026: 4 hrs 1 mins</title></rect>
+<rect class="c" x="744" y="104" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:600ms"><title>Wed, Nov 25 2026: 4 hrs 59 mins</title></rect>
+<rect class="c" x="744" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:600ms"><title>Thu, Nov 26 2026: 5 hrs 9 mins</title></rect>
+<rect class="c" x="744" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:600ms"><title>Fri, Nov 27 2026: 4 hrs 29 mins</title></rect>
+<rect class="c" x="744" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:600ms"><title>Sat, Nov 28 2026: 2 hrs 12 mins</title></rect>
+<rect class="c" x="758" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:612ms"><title>Sun, Nov 29 2026: no activity</title></rect>
+<rect class="c" x="758" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:612ms"><title>Mon, Nov 30 2026: 3 hrs 19 mins</title></rect>
+<rect class="c" x="758" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:612ms"><title>Tue, Dec 01 2026: no activity</title></rect>
+<rect class="c" x="758" y="104" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:612ms"><title>Wed, Dec 02 2026: 10 mins</title></rect>
+<rect class="c" x="758" y="118" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:612ms"><title>Thu, Dec 03 2026: 35 mins</title></rect>
+<rect class="c" x="758" y="132" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:612ms"><title>Fri, Dec 04 2026: 1 hrs 4 mins</title></rect>
+<rect class="c" x="758" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:612ms"><title>Sat, Dec 05 2026: no activity</title></rect>
+<rect class="c" x="772" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:624ms"><title>Sun, Dec 06 2026: no activity</title></rect>
+<rect class="c" x="772" y="76" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:624ms"><title>Mon, Dec 07 2026: 5 hrs 7 mins</title></rect>
+<rect class="c" x="772" y="90" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:624ms"><title>Tue, Dec 08 2026: 5 hrs 6 mins</title></rect>
+<rect class="c" x="772" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:624ms"><title>Wed, Dec 09 2026: 1 hrs 49 mins</title></rect>
+<rect class="c" x="772" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:624ms"><title>Thu, Dec 10 2026: 5 hrs 50 mins</title></rect>
+<rect class="c" x="772" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:624ms"><title>Fri, Dec 11 2026: 5 hrs 11 mins</title></rect>
+<rect class="c" x="772" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:624ms"><title>Sat, Dec 12 2026: 47 mins</title></rect>
+<text x="44" y="182" fill="#8b949e" font-size="11">689 hrs 37 mins coded in the last year</text>
+<text x="634" y="182" fill="#e6edf3" font-size="11" font-weight="600">Less</text>
+<rect x="666" y="172" width="11" height="11" rx="2" fill="#161b22"/>
+<rect x="680" y="172" width="11" height="11" rx="2" fill="#263a56"/>
+<rect x="694" y="172" width="11" height="11" rx="2" fill="#35557d"/>
+<rect x="708" y="172" width="11" height="11" rx="2" fill="#4f7cb0"/>
+<rect x="722" y="172" width="11" height="11" rx="2" fill="#7fa8d6"/>
+<rect x="736" y="172" width="11" height="11" rx="2" fill="#dbe7f5"/>
+<text x="754" y="182" fill="#e6edf3" font-size="11" font-weight="600">More</text>
+</svg>
