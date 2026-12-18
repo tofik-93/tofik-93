@@ -10,7 +10,7 @@
 <rect class="c" x="44" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Tue, Dec 16 2025: no activity</title></rect>
 <rect class="c" x="44" y="104" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Wed, Dec 17 2025: no activity</title></rect>
 <rect class="c" x="44" y="118" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Thu, Dec 18 2025: no activity</title></rect>
-<rect class="c" x="44" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:0ms"><title>Fri, Dec 19 2025: 3 hrs 30 mins</title></rect>
+<rect class="c" x="44" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Fri, Dec 19 2025: no activity</title></rect>
 <rect class="c" x="44" y="146" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:0ms"><title>Sat, Dec 20 2025: no activity</title></rect>
 <rect class="c" x="58" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:12ms"><title>Sun, Dec 21 2025: no activity</title></rect>
 <rect class="c" x="58" y="76" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:12ms"><title>Mon, Dec 22 2025: 2 hrs</title></rect>
@@ -129,7 +129,7 @@
 <rect class="c" x="268" y="132" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:192ms"><title>Fri, Apr 10 2026: no activity</title></rect>
 <rect class="c" x="268" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:192ms"><title>Sat, Apr 11 2026: 1 hrs 34 mins</title></rect>
 <rect class="c" x="282" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:204ms"><title>Sun, Apr 12 2026: no activity</title></rect>
-<rect class="c" x="282" y="76" width="11" height="11" rx="2" fill="#263a56" style="animation-delay:204ms"><title>Mon, Apr 13 2026: 39 mins</title></rect>
+<rect class="c" x="282" y="76" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:204ms"><title>Mon, Apr 13 2026: 39 mins</title></rect>
 <rect class="c" x="282" y="90" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:204ms"><title>Tue, Apr 14 2026: no activity</title></rect>
 <rect class="c" x="282" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:204ms"><title>Wed, Apr 15 2026: 2 hrs 30 mins</title></rect>
 <rect class="c" x="282" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:204ms"><title>Thu, Apr 16 2026: 4 hrs 16 mins</title></rect>
@@ -164,7 +164,7 @@
 <rect class="c" x="338" y="118" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:252ms"><title>Thu, May 14 2026: 1 hrs 21 mins</title></rect>
 <rect class="c" x="338" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:252ms"><title>Fri, May 15 2026: 4 hrs 29 mins</title></rect>
 <rect class="c" x="338" y="146" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:252ms"><title>Sat, May 16 2026: 1 hrs 3 mins</title></rect>
-<rect class="c" x="352" y="62" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:264ms"><title>Sun, May 17 2026: 1 hrs 28 mins</title></rect>
+<rect class="c" x="352" y="62" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:264ms"><title>Sun, May 17 2026: 1 hrs 28 mins</title></rect>
 <rect class="c" x="352" y="76" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:264ms"><title>Mon, May 18 2026: 2 hrs 28 mins</title></rect>
 <rect class="c" x="352" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:264ms"><title>Tue, May 19 2026: 3 hrs 49 mins</title></rect>
 <rect class="c" x="352" y="104" width="11" height="11" rx="2" fill="#35557d" style="animation-delay:264ms"><title>Wed, May 20 2026: 1 hrs 7 mins</title></rect>
@@ -299,7 +299,7 @@
 <rect class="c" x="604" y="90" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:480ms"><title>Tue, Sep 22 2026: 2 hrs 48 mins</title></rect>
 <rect class="c" x="604" y="104" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:480ms"><title>Wed, Sep 23 2026: 3 hrs 34 mins</title></rect>
 <rect class="c" x="604" y="118" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:480ms"><title>Thu, Sep 24 2026: 2 hrs 20 mins</title></rect>
-<rect class="c" x="604" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:480ms"><title>Fri, Sep 25 2026: 4 hrs 15 mins</title></rect>
+<rect class="c" x="604" y="132" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:480ms"><title>Fri, Sep 25 2026: 4 hrs 15 mins</title></rect>
 <rect class="c" x="604" y="146" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:480ms"><title>Sat, Sep 26 2026: 1 hrs 34 mins</title></rect>
 <rect class="c" x="618" y="62" width="11" height="11" rx="2" fill="#161b22" style="animation-delay:492ms"><title>Sun, Sep 27 2026: no activity</title></rect>
 <rect class="c" x="618" y="76" width="11" height="11" rx="2" fill="#7fa8d6" style="animation-delay:492ms"><title>Mon, Sep 28 2026: 3 hrs 35 mins</title></rect>
@@ -385,7 +385,8 @@
 <rect class="c" x="772" y="90" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:624ms"><title>Tue, Dec 15 2026: 2 hrs 13 mins</title></rect>
 <rect class="c" x="772" y="104" width="11" height="11" rx="2" fill="#4f7cb0" style="animation-delay:624ms"><title>Wed, Dec 16 2026: 2 hrs 20 mins</title></rect>
 <rect class="c" x="772" y="118" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:624ms"><title>Thu, Dec 17 2026: 7 hrs 7 mins</title></rect>
-<text x="44" y="182" fill="#8b949e" font-size="11">695 hrs 31 mins coded in the last year</text>
+<rect class="c" x="772" y="132" width="11" height="11" rx="2" fill="#dbe7f5" style="animation-delay:624ms"><title>Fri, Dec 18 2026: 4 hrs 37 mins</title></rect>
+<text x="44" y="182" fill="#8b949e" font-size="11">696 hrs 38 mins coded in the last year</text>
 <text x="634" y="182" fill="#e6edf3" font-size="11" font-weight="600">Less</text>
 <rect x="666" y="172" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="680" y="172" width="11" height="11" rx="2" fill="#263a56"/>
